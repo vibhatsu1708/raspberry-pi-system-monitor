@@ -1,1 +1,1 @@
-# raspberry-pi-system-monitor
+# Raspberry Pi system monitor
